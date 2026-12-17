@@ -7,7 +7,7 @@
 
 <hr>
 
-<label for="lista">Lista de Origens</label>
+<label for="lista">Lista de Origens ({{listOrigem.length}})</label>
 <ul id="lista">
 @for(item of listOrigem; track $index){
     <li>{{item.id}} - {{item.pais}} / {{item.cidade}}</li>

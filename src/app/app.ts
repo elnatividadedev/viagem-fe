@@ -12,7 +12,7 @@ export class App {
 
   protected rotaOrigem: string = '/show-origem'
 
-  protected router:Router = inject(Router)
+  protected router: Router = inject(Router)
 
   gotoOrigem(): void {
     this.router.navigate(['/show-origem'])

@@ -19,13 +19,13 @@ export class OrigemService {
 
     getList(skip:number, limit:number): Observable<Origem[]> {
         return this.httpClient.get<Origem[]>(
-            this.url + '/api/v1/origem?skip='+ skip +'&limit='+ limit
+            this.url + '/api/v1/origem?skip='+skip+'&limit='+ limit
         )
     }
 
     get(id:number): Observable<Origem>{
         return this.httpClient.get<Origem>(
-            this.url + '/api/v1/origem/'+ id
+            this.url + '/api/v1/origem/'+id
         )
     }
 
