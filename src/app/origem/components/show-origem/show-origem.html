@@ -1,0 +1,15 @@
+<h1>Show Origem</h1>
+
+<hr>
+
+<label for="origem">Origem Selecionada</label>
+<span id="origem">{{origem.pais}}</span>
+
+<hr>
+
+<label for="lista">Lista de Origens</label>
+<ul id="lista">
+@for(item of listOrigem; track $index){
+    <li>{{item.id}} - {{item.pais}} / {{item.cidade}}</li>
+}
+</ul>
